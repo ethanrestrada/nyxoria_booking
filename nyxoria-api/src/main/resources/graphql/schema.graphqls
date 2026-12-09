@@ -1,0 +1,17 @@
+type Query {
+    applicationName: String!
+    companies(page: Int! = 0, size: Int! = 20): CompanyPage!
+}
+
+type CompanySummary {
+    id: ID!
+    slug: String!
+    name: String!
+}
+
+type CompanyPage {
+    items: [CompanySummary!]!
+    page: Int!
+    size: Int!
+    hasNext: Boolean!
+}

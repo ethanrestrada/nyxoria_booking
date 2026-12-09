@@ -1,0 +1,109 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+.env
+.env.*
+!.env.example
+
+docs
+
+### Spring Boot / Maven (nyxoria-api) ###
+/nyxoria-api/target/
+/nyxoria-api/.m2/
+/nyxoria-api/**/*.class
+
+### API runtime logs and JVM diagnostics ###
+/nyxoria-api/logs/
+/nyxoria-api/**/*.log
+/nyxoria-api/**/*.log.*
+/nyxoria-api/hs_err_pid*
+/nyxoria-api/replay_pid*
+/nyxoria-api/**/*.hprof
+/nyxoria-api/**/*.jfr
+
+# API secrets are covered by .env and .env.* above.
+# Keep .env.example, application*.yaml, GraphQL schemas, Flyway migrations,
+# pom.xml, mvnw, mvnw.cmd and .mvn/wrapper files under version control.
+
+### Angular / Node (nyxoria-web) ###
+/nyxoria-web/node_modules/
+/nyxoria-web/.angular/cache/
+/nyxoria-web/dist/
+/nyxoria-web/out-tsc/
+/nyxoria-web/coverage/
+/nyxoria-web/tmp/
+/nyxoria-web/bazel-out/
+/nyxoria-web/.sass-cache/
+/nyxoria-web/npm-debug.log*
+/nyxoria-web/yarn-debug.log*
+/nyxoria-web/yarn-error.log*
+/nyxoria-web/pnpm-debug.log*
+
+### Flutter / Dart (nyxoria-mobile) ###
+/nyxoria-mobile/.dart_tool/
+/nyxoria-mobile/.pub-cache/
+/nyxoria-mobile/.pub/
+/nyxoria-mobile/.flutter-plugins
+/nyxoria-mobile/.flutter-plugins-dependencies
+/nyxoria-mobile/.widget_preview/
+/nyxoria-mobile/build/
+/nyxoria-mobile/coverage/
+/nyxoria-mobile/**/doc/api/
+/nyxoria-mobile/app.*.symbols
+/nyxoria-mobile/app.*.map.json
+
+### Flutter Android: local SDK, builds and signing ###
+/nyxoria-mobile/android/.gradle/
+/nyxoria-mobile/android/.kotlin/
+/nyxoria-mobile/android/**/.cxx/
+/nyxoria-mobile/android/local.properties
+/nyxoria-mobile/android/key.properties
+/nyxoria-mobile/android/**/*.jks
+/nyxoria-mobile/android/**/*.keystore
+/nyxoria-mobile/android/app/debug/
+/nyxoria-mobile/android/app/profile/
+/nyxoria-mobile/android/app/release/
+
+### Flutter iOS: dependencies and generated files ###
+/nyxoria-mobile/ios/Pods/
+/nyxoria-mobile/ios/.symlinks/
+/nyxoria-mobile/ios/**/DerivedData/
+/nyxoria-mobile/ios/**/xcuserdata/
+/nyxoria-mobile/ios/Flutter/ephemeral/
+/nyxoria-mobile/ios/Flutter/Generated.xcconfig
+/nyxoria-mobile/ios/Flutter/flutter_export_environment.sh
+/nyxoria-mobile/ios/Runner/GeneratedPluginRegistrant.*
+
+# Keep package-lock.json, pubspec.lock, .metadata, web_dev_config.yaml
+# and application source/configuration under version control.
